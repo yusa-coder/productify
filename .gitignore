@@ -1,0 +1,4 @@
+node)modules
+.env
+dist
+.DS_store
