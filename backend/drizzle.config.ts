@@ -6,6 +6,8 @@ export default defineConfig({
   dialect: "postgresql",                           
   dbCredentials: {
     url: env.DB_URL!,
-  }     
+  },
+  verbose: true,
+  strict: true,
 });
 

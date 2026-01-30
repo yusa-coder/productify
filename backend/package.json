@@ -7,7 +7,10 @@
   "build": "tsc",
   "start": "node dist/index.js",
   "db:push": "drizzle-kit push",
-  "db:generate": "drizzle-kit generate"
+  "db:generate": "drizzle-kit generate",
+  "db:reset": "ts-node scripts/reset-db.ts",
+  "db:setup": "ts-node scripts/setup-db.ts",
+  "db:check": "ts-node scripts/check-db.ts"
 },
   "keywords": [],
   "author": "",
